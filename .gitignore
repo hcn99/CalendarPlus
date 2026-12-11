@@ -1,0 +1,33 @@
+# Build outputs
+/desktop/target/
+/installer/target/
+/minecraft-mod/build/
+/minecraft-mod/.gradle/
+/minecraft-mod/run/
+/dist/
+
+# Local logs and databases
+*.log
+*.db
+*.db-shm
+*.db-wal
+/test-data/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets and environment overrides
+.env
+.env.*
+*.pem
+*.p12
+credentials.json
+client_secret*.json
+
+# Rust backup files
+*.rs.bk
